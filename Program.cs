@@ -4,6 +4,6 @@ class Program
 {
     static void Main()
     {
-        Console.WriteLine("GitHub에서 다시 실행합니다.");
+        Console.WriteLine("3번째 커밋 푸시 입니다.");
     }
 }
