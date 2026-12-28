@@ -4,6 +4,6 @@ class Program
 {
     static void Main()
     {
-        Console.WriteLine("게임 개발 첫날입니다.");
+        Console.WriteLine("GitHub에서 다시 실행합니다.");
     }
 }
